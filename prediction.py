@@ -1,6 +1,5 @@
 # -----------------------------
 # 🎯 Breast Cancer Prediction using Machine Learning
-# Developed by: Ishika Sakhare
 # -----------------------------
 
 # Importing required libraries
